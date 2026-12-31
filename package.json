@@ -1,0 +1,18 @@
+
+{
+  "name": "ui-automation-framework",
+  "version": "1.0.0",
+  "description": "Framework de automatizacion de pruebas UI utilizando Playwright, Cucumber, Gherkin y JavaScript",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [
+    "qa",
+    "automation",
+    "playwright",
+    "cucumber",
+    "gherkin",
+    "ui-testing"
+  ],
+  "author": "",
+  "license": "ISC"
+}
