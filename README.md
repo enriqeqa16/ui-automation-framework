@@ -27,3 +27,5 @@ Este proyecto está enfocado exclusivamente en pruebas de automatización de int
 ## Estado del proyecto
 
 En desarrollo.
+
+## Framework desarrollado por el Ingeniero en Sistema Rodolfo Enrique Solis Rios ##
